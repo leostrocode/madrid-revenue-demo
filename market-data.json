@@ -154,8 +154,46 @@
       "url": "https://diario.madrid.es/blog/2026/10/10/calendario-laboral-2027-todos-los-dias-festivos-en-la-ciudad-de-madrid/"
     }
   ],
-  "market": [],
+  "market": [
+    {
+      "date": "2027-01-15",
+      "name": "Spacious 2BR at Palacio Real",
+      "price": 699,
+      "url": "https://www.vrbo.com/en-gb/p3878386vb",
+      "propertyId": "vrbo-3878386",
+      "observedAt": "2026-12-13",
+      "currency": "GBP",
+      "source": "Vrbo public listing FAQ",
+      "platform": "VRBO",
+      "nights": 1,
+      "guests": 2,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "priceBasis": "nightly_total",
+      "comparable": false,
+      "conditions": "Published starting price including taxes and fees; not a live two-night quote."
+    },
+    {
+      "date": "2027-01-10",
+      "name": "Central Madrid 2BR/2BA Comfort & Convenience",
+      "price": 655,
+      "url": "https://www.vrbo.com/en-gb/p11993485",
+      "propertyId": "vrbo-11993485",
+      "observedAt": "2026-12-14",
+      "currency": "GBP",
+      "source": "Vrbo public listing FAQ",
+      "platform": "VRBO",
+      "nights": 1,
+      "guests": 2,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "priceBasis": "nightly_total",
+      "comparable": false,
+      "conditions": "Published starting price including taxes and fees; not a live two-night quote."
+    }
+  ],
   "notes": [
-    "Agenda oficial revisada 15/12/2026. Sin nuevas tarifas comparables verificadas; no implica ausencia de disponibilidad."
+    "Agenda oficial revisada 15/12/2026. Sin nuevas tarifas comparables verificadas; no implica ausencia de disponibilidad.",
+    "15/12/2026: two public VRBO indicative one-night rates recorded separately; excluded from comparable average."
   ]
 }
