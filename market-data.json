@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:44:20Z",
+  "updated": "2026-12-18T06:46:19Z",
   "events": [
     {
       "title": "PMG Promogift",
@@ -152,6 +152,30 @@
       "category": "festivo",
       "source": "Ayuntamiento de Madrid",
       "url": "https://diario.madrid.es/blog/2026/10/10/calendario-laboral-2027-todos-los-dias-festivos-en-la-ciudad-de-madrid/"
+    },
+    {
+      "title": "Winemad",
+      "start": "2027-03-15",
+      "end": "2027-03-17",
+      "category": "feria",
+      "source": "IFEMA MADRID",
+      "url": "https://www.ifema.es/calendario/marzo"
+    },
+    {
+      "title": "Mercedes-Benz Fashion Week Madrid",
+      "start": "2027-03-15",
+      "end": "2027-03-18",
+      "category": "feria",
+      "source": "IFEMA MADRID",
+      "url": "https://www.ifema.es/calendario/marzo"
+    },
+    {
+      "title": "REBUILD",
+      "start": "2027-03-16",
+      "end": "2027-03-18",
+      "category": "feria",
+      "source": "IFEMA MADRID",
+      "url": "https://www.ifema.es/calendario/marzo"
     }
   ],
   "market": [
@@ -194,6 +218,7 @@
   ],
   "notes": [
     "Agenda oficial revisada 15/12/2026. Sin nuevas tarifas comparables verificadas; no implica ausencia de disponibilidad.",
-    "15/12/2026: two public VRBO indicative one-night rates recorded separately; excluded from comparable average."
+    "15/12/2026: two public VRBO indicative one-night rates recorded separately; excluded from comparable average.",
+    "18/12/2026: agenda IFEMA ampliada; ninguna nueva tarifa comparable autorizada y verificada. Actualización de eventos únicamente."
   ]
 }
