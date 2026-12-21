@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T06:48:22Z",
+  "updated": "2026-12-21T06:15:42Z",
   "events": [
     {
       "title": "PMG Promogift",
@@ -184,6 +184,14 @@
       "category": "festival",
       "source": "IFEMA MADRID",
       "url": "https://www.ifema.es/en/calendar/january"
+    },
+    {
+      "title": "WAH",
+      "start": "2026-09-17",
+      "end": "2027-03-27",
+      "category": "festival",
+      "source": "IFEMA MADRID",
+      "url": "https://www.ifema.es/calendario/enero"
     }
   ],
   "market": [
@@ -228,6 +236,7 @@
     "Agenda oficial revisada 15/12/2026. Sin nuevas tarifas comparables verificadas; no implica ausencia de disponibilidad.",
     "15/12/2026: two public VRBO indicative one-night rates recorded separately; excluded from comparable average.",
     "18/12/2026: agenda IFEMA ampliada; ninguna nueva tarifa comparable autorizada y verificada. Actualización de eventos únicamente.",
-    "19/12/2026: Circlassica confirmado en agenda IFEMA; sin nuevas tarifas comparables autorizadas y verificadas."
+    "19/12/2026: Circlassica confirmado en agenda IFEMA; sin nuevas tarifas comparables autorizadas y verificadas.",
+    "21/12/2026: WAH añadido según agenda oficial IFEMA; sin nuevas tarifas comparables verificadas."
   ]
 }
