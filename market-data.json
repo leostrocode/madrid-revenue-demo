@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:15:42Z",
+  "updated": "2026-12-22T06:38:33Z",
   "events": [
     {
       "title": "PMG Promogift",
@@ -192,6 +192,14 @@
       "category": "festival",
       "source": "IFEMA MADRID",
       "url": "https://www.ifema.es/calendario/enero"
+    },
+    {
+      "title": "Art Madrid",
+      "start": "2027-03-02",
+      "end": "2027-03-07",
+      "category": "feria",
+      "source": "Art Madrid",
+      "url": "https://www.art-madrid.com/es/informacion"
     }
   ],
   "market": [
