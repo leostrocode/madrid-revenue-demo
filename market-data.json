@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T06:38:33Z",
+  "updated": "2026-12-23T06:19:46Z",
   "events": [
     {
       "title": "PMG Promogift",
@@ -200,6 +200,14 @@
       "category": "feria",
       "source": "Art Madrid",
       "url": "https://www.art-madrid.com/es/informacion"
+    },
+    {
+      "title": "Madrid Fusión",
+      "start": "2027-02-01",
+      "end": "2027-02-03",
+      "category": "feria",
+      "source": "IFEMA MADRID",
+      "url": "https://www.ifema.es/madrid-fusion"
     }
   ],
   "market": [
@@ -245,6 +253,7 @@
     "15/12/2026: two public VRBO indicative one-night rates recorded separately; excluded from comparable average.",
     "18/12/2026: agenda IFEMA ampliada; ninguna nueva tarifa comparable autorizada y verificada. Actualización de eventos únicamente.",
     "19/12/2026: Circlassica confirmado en agenda IFEMA; sin nuevas tarifas comparables autorizadas y verificadas.",
-    "21/12/2026: WAH añadido según agenda oficial IFEMA; sin nuevas tarifas comparables verificadas."
+    "21/12/2026: WAH añadido según agenda oficial IFEMA; sin nuevas tarifas comparables verificadas.",
+    "23/12/2026: Madrid Fusión confirmado por IFEMA; sin nuevas tarifas comparables verificadas."
   ]
 }
