@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T06:19:46Z",
+  "updated": "2026-12-24T06:44:33Z",
   "events": [
     {
       "title": "PMG Promogift",
@@ -208,6 +208,62 @@
       "category": "feria",
       "source": "IFEMA MADRID",
       "url": "https://www.ifema.es/madrid-fusion"
+    },
+    {
+      "title": "Mon Laferte",
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "category": "festival",
+      "source": "Movistar Arena",
+      "url": "https://www.movistararena.es/programacion/"
+    },
+    {
+      "title": "Niña Polaca",
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "category": "festival",
+      "source": "Movistar Arena",
+      "url": "https://www.movistararena.es/programacion/"
+    },
+    {
+      "title": "Duncan Dhu",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "category": "festival",
+      "source": "Movistar Arena",
+      "url": "https://www.movistararena.es/programacion/"
+    },
+    {
+      "title": "Muse",
+      "start": "2027-01-19",
+      "end": "2027-01-20",
+      "category": "festival",
+      "source": "Movistar Arena",
+      "url": "https://www.movistararena.es/programacion/"
+    },
+    {
+      "title": "Tini",
+      "start": "2027-01-26",
+      "end": "2027-01-28",
+      "category": "festival",
+      "source": "Movistar Arena",
+      "url": "https://www.movistararena.es/programacion/"
+    },
+    {
+      "title": "Disney On Ice",
+      "start": "2027-02-11",
+      "end": "2027-02-14",
+      "category": "festival",
+      "source": "Movistar Arena",
+      "url": "https://www.movistararena.es/programacion/"
+    },
+    {
+      "title": "Gilberto Santa Rosa",
+      "start": "2027-03-04",
+      "end": "2027-03-04",
+      "category": "festival",
+      "source": "Movistar Arena",
+      "url": "https://www.movistararena.es/programacion/"
     }
   ],
   "market": [
@@ -254,6 +310,7 @@
     "18/12/2026: agenda IFEMA ampliada; ninguna nueva tarifa comparable autorizada y verificada. Actualización de eventos únicamente.",
     "19/12/2026: Circlassica confirmado en agenda IFEMA; sin nuevas tarifas comparables autorizadas y verificadas.",
     "21/12/2026: WAH añadido según agenda oficial IFEMA; sin nuevas tarifas comparables verificadas.",
-    "23/12/2026: Madrid Fusión confirmado por IFEMA; sin nuevas tarifas comparables verificadas."
+    "23/12/2026: Madrid Fusión confirmado por IFEMA; sin nuevas tarifas comparables verificadas.",
+    "24/12/2026: agenda Movistar Arena ampliada; sin nuevas tarifas comparables autorizadas y verificadas."
   ]
 }
