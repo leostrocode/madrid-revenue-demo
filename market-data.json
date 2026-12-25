@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:44:33Z",
+  "updated": "2026-12-25T06:50:26Z",
   "events": [
     {
       "title": "PMG Promogift",
@@ -264,6 +264,46 @@
       "category": "festival",
       "source": "Movistar Arena",
       "url": "https://www.movistararena.es/programacion/"
+    },
+    {
+      "title": "Preuvas Puerta del Sol",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "category": "festival",
+      "source": "Madrid Turismo oficial",
+      "url": "https://www.esmadrid.com/sites/default/files/calendario_eventos_madrid.pdf"
+    },
+    {
+      "title": "Nochevieja Puerta del Sol",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "category": "festival",
+      "source": "Madrid Turismo oficial",
+      "url": "https://www.esmadrid.com/sites/default/files/calendario_eventos_madrid.pdf"
+    },
+    {
+      "title": "Cabalgata de Reyes",
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "category": "festival",
+      "source": "Madrid Turismo oficial",
+      "url": "https://www.esmadrid.com/sites/default/files/calendario_eventos_madrid.pdf"
+    },
+    {
+      "title": "Carnaval Madrid",
+      "start": "2027-02-06",
+      "end": "2027-02-10",
+      "category": "festival",
+      "source": "Madrid Turismo oficial",
+      "url": "https://www.esmadrid.com/en/local-madrid-events-2023"
+    },
+    {
+      "title": "Semana Santa Madrid",
+      "start": "2027-03-19",
+      "end": "2027-03-28",
+      "category": "festival",
+      "source": "Madrid Turismo oficial",
+      "url": "https://www.esmadrid.com/en/local-madrid-events-2023"
     }
   ],
   "market": [
@@ -311,6 +351,7 @@
     "19/12/2026: Circlassica confirmado en agenda IFEMA; sin nuevas tarifas comparables autorizadas y verificadas.",
     "21/12/2026: WAH añadido según agenda oficial IFEMA; sin nuevas tarifas comparables verificadas.",
     "23/12/2026: Madrid Fusión confirmado por IFEMA; sin nuevas tarifas comparables verificadas.",
-    "24/12/2026: agenda Movistar Arena ampliada; sin nuevas tarifas comparables autorizadas y verificadas."
+    "24/12/2026: agenda Movistar Arena ampliada; sin nuevas tarifas comparables autorizadas y verificadas.",
+    "25/12/2026: agenda turística municipal ampliada; Booking devuelve precios por alojamiento pero no confirma unidad exacta ni permiso de republicación comercial. Sin nuevas tarifas comparables."
   ]
 }
