@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T06:50:26Z",
+  "updated": "2026-12-26T06:07:20Z",
   "events": [
     {
       "title": "PMG Promogift",
@@ -304,6 +304,30 @@
       "category": "festival",
       "source": "Madrid Turismo oficial",
       "url": "https://www.esmadrid.com/en/local-madrid-events-2023"
+    },
+    {
+      "title": "Festivo: San José",
+      "start": "2027-03-19",
+      "end": "2027-03-19",
+      "category": "festivo",
+      "source": "Ayuntamiento de Madrid",
+      "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Actividad-economica-y-hacienda/Empresa-y-comercio/Calendario-oficial-laboral-y-de-dias-inhabiles-y-festivos-2027-para-Madrid/?vgnextchannel=78da6d5ef88fe410VgnVCM1000000b205a0aRCRD&vgnextfmt=default&vgnextoid=f67c646ba5011a10VgnVCM100000891ecb1aRCRD"
+    },
+    {
+      "title": "Festivo: Jueves Santo",
+      "start": "2027-03-25",
+      "end": "2027-03-25",
+      "category": "festivo",
+      "source": "Ayuntamiento de Madrid",
+      "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Actividad-economica-y-hacienda/Empresa-y-comercio/Calendario-oficial-laboral-y-de-dias-inhabiles-y-festivos-2027-para-Madrid/?vgnextchannel=78da6d5ef88fe410VgnVCM1000000b205a0aRCRD&vgnextfmt=default&vgnextoid=f67c646ba5011a10VgnVCM100000891ecb1aRCRD"
+    },
+    {
+      "title": "Festivo: Viernes Santo",
+      "start": "2027-03-26",
+      "end": "2027-03-26",
+      "category": "festivo",
+      "source": "Ayuntamiento de Madrid",
+      "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Actividad-economica-y-hacienda/Empresa-y-comercio/Calendario-oficial-laboral-y-de-dias-inhabiles-y-festivos-2027-para-Madrid/?vgnextchannel=78da6d5ef88fe410VgnVCM1000000b205a0aRCRD&vgnextfmt=default&vgnextoid=f67c646ba5011a10VgnVCM100000891ecb1aRCRD"
     }
   ],
   "market": [
@@ -352,6 +376,7 @@
     "21/12/2026: WAH añadido según agenda oficial IFEMA; sin nuevas tarifas comparables verificadas.",
     "23/12/2026: Madrid Fusión confirmado por IFEMA; sin nuevas tarifas comparables verificadas.",
     "24/12/2026: agenda Movistar Arena ampliada; sin nuevas tarifas comparables autorizadas y verificadas.",
-    "25/12/2026: agenda turística municipal ampliada; Booking devuelve precios por alojamiento pero no confirma unidad exacta ni permiso de republicación comercial. Sin nuevas tarifas comparables."
+    "25/12/2026: agenda turística municipal ampliada; Booking devuelve precios por alojamiento pero no confirma unidad exacta ni permiso de republicación comercial. Sin nuevas tarifas comparables.",
+    "26/12/2026: calendario laboral municipal 2027 ampliado con tres festivos de marzo; sin nuevas tarifas comparables verificadas ni permiso de republicación comercial."
   ]
 }
