@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T06:07:20Z",
+  "updated": "2026-12-28T06:22:40Z",
   "events": [
     {
       "title": "PMG Promogift",
@@ -328,6 +328,14 @@
       "category": "festivo",
       "source": "Ayuntamiento de Madrid",
       "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Actividad-economica-y-hacienda/Empresa-y-comercio/Calendario-oficial-laboral-y-de-dias-inhabiles-y-festivos-2027-para-Madrid/?vgnextchannel=78da6d5ef88fe410VgnVCM1000000b205a0aRCRD&vgnextfmt=default&vgnextoid=f67c646ba5011a10VgnVCM100000891ecb1aRCRD"
+    },
+    {
+      "title": "JUSTMAD",
+      "start": "2027-03-04",
+      "end": "2027-03-07",
+      "category": "feria",
+      "source": "JUSTMAD",
+      "url": "https://justmad.es/"
     }
   ],
   "market": [
