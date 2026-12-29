@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T06:22:40Z",
+  "updated": "2026-12-29T06:05:55Z",
   "events": [
     {
       "title": "PMG Promogift",
@@ -336,6 +336,14 @@
       "category": "feria",
       "source": "JUSTMAD",
       "url": "https://justmad.es/"
+    },
+    {
+      "title": "Japan Weekend Madrid",
+      "start": "2027-02-13",
+      "end": "2027-02-14",
+      "category": "feria",
+      "source": "IFEMA MADRID",
+      "url": "https://www.ifema.es/calendario/ferias"
     }
   ],
   "market": [
@@ -385,6 +393,7 @@
     "23/12/2026: Madrid Fusión confirmado por IFEMA; sin nuevas tarifas comparables verificadas.",
     "24/12/2026: agenda Movistar Arena ampliada; sin nuevas tarifas comparables autorizadas y verificadas.",
     "25/12/2026: agenda turística municipal ampliada; Booking devuelve precios por alojamiento pero no confirma unidad exacta ni permiso de republicación comercial. Sin nuevas tarifas comparables.",
-    "26/12/2026: calendario laboral municipal 2027 ampliado con tres festivos de marzo; sin nuevas tarifas comparables verificadas ni permiso de republicación comercial."
+    "26/12/2026: calendario laboral municipal 2027 ampliado con tres festivos de marzo; sin nuevas tarifas comparables verificadas ni permiso de republicación comercial.",
+    "29/12/2026: Japan Weekend confirmado por IFEMA; sin nuevas tarifas comparables autorizadas. BOE y organizador difieren en fechas de Bisutex y Fashion Week; se mantienen las del organizador."
   ]
 }
