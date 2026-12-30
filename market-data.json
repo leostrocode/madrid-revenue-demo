@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T06:05:55Z",
+  "updated": "2026-12-30T06:47:19Z",
   "events": [
     {
       "title": "PMG Promogift",
@@ -344,6 +344,70 @@
       "category": "feria",
       "source": "IFEMA MADRID",
       "url": "https://www.ifema.es/calendario/ferias"
+    },
+    {
+      "title": "Sidecars",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "category": "festival",
+      "source": "Movistar Arena",
+      "url": "https://www.movistararena.es/programacion/"
+    },
+    {
+      "title": "Carlos Ares",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "category": "festival",
+      "source": "Movistar Arena",
+      "url": "https://www.movistararena.es/programacion/"
+    },
+    {
+      "title": "La Pantera bby",
+      "start": "2027-01-31",
+      "end": "2027-02-01",
+      "category": "festival",
+      "source": "Movistar Arena",
+      "url": "https://www.movistararena.es/programacion/"
+    },
+    {
+      "title": "El Barrio",
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "category": "festival",
+      "source": "Movistar Arena",
+      "url": "https://www.movistararena.es/programacion/"
+    },
+    {
+      "title": "Kase.O",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "category": "festival",
+      "source": "Movistar Arena",
+      "url": "https://www.movistararena.es/programacion/"
+    },
+    {
+      "title": "Supersubmarina",
+      "start": "2027-03-02",
+      "end": "2027-03-02",
+      "category": "festival",
+      "source": "Movistar Arena",
+      "url": "https://www.movistararena.es/programacion/"
+    },
+    {
+      "title": "La Casa Azul",
+      "start": "2027-03-05",
+      "end": "2027-03-05",
+      "category": "festival",
+      "source": "Movistar Arena",
+      "url": "https://www.movistararena.es/programacion/"
+    },
+    {
+      "title": "Wisin",
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "category": "festival",
+      "source": "Movistar Arena",
+      "url": "https://www.movistararena.es/programacion/"
     }
   ],
   "market": [
@@ -394,6 +458,7 @@
     "24/12/2026: agenda Movistar Arena ampliada; sin nuevas tarifas comparables autorizadas y verificadas.",
     "25/12/2026: agenda turística municipal ampliada; Booking devuelve precios por alojamiento pero no confirma unidad exacta ni permiso de republicación comercial. Sin nuevas tarifas comparables.",
     "26/12/2026: calendario laboral municipal 2027 ampliado con tres festivos de marzo; sin nuevas tarifas comparables verificadas ni permiso de republicación comercial.",
-    "29/12/2026: Japan Weekend confirmado por IFEMA; sin nuevas tarifas comparables autorizadas. BOE y organizador difieren en fechas de Bisutex y Fashion Week; se mantienen las del organizador."
+    "29/12/2026: Japan Weekend confirmado por IFEMA; sin nuevas tarifas comparables autorizadas. BOE y organizador difieren en fechas de Bisutex y Fashion Week; se mantienen las del organizador.",
+    "30/12/2026: agenda Movistar Arena ampliada; Booking consultado para cuatro estancias, sin tarifas de unidad exacta con permiso de republicación confirmado."
   ]
 }
